@@ -20,5 +20,5 @@ This only checks if the index page of the server is working. I haven't set up
 ## Betterstack
 Fons uses Betterstack.com (Live Tail) for monitoring one project and it works really well. By default, betterstack will not consume any logs from Julia though. 
 
-See https://github.com/biaslab/BMLIP-colorized where I documented how I set this up.
+See https://github.com/bmlip/course where I documented how I set this up.
 
