@@ -64,6 +64,12 @@ RestartSec=5
 User=$(whoami)
 Group=$(id -gn)
 
+# Restart when out of memory
+MemoryAccounting=true
+MemoryMax=95%
+MemorySwapMax=0
+OOMPolicy=stop
+
 [Install]
 WantedBy=default.target
 __EOF__
