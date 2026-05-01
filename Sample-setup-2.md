@@ -89,7 +89,7 @@ cat > $TEMPFILE << __EOF__
 export JULIA_PKG_USE_CLI_GIT=true
 
 cd /home/<your-username>/<your-repo>  # ⛔️⚠️ Make sure to change to the absolute path to your repository. Don't use ~.
-julia --project="pluto-slider-server-environment" -e "import Pkg; Pkg.instantiate(); import PlutoSliderServer; PlutoSliderServer.run_git_directory(\".\")"
+julia --project="pluto-deployment-environment" -e "import Pkg; Pkg.instantiate(); import PlutoSliderServer; PlutoSliderServer.run_git_directory(\".\")"
 __EOF__
 
 sudo mv $TEMPFILE /usr/local/bin/pluto-slider-server.sh
